@@ -1,4 +1,4 @@
-* Add school attribute for each project https://github.com/NYU-RTS/rts-coldfront/pull/2
+* Replace FieldOfScience with School in Project https://github.com/NYU-RTS/rts-coldfront/pull/2
 * Add generic resource for school https://github.com/NYU-RTS/rts-coldfront/pull/13
 * Add approver user https://github.com/NYU-RTS/rts-coldfront/pull/15
 * Coupling approval with school https://github.com/NYU-RTS/rts-coldfront/pull/14
