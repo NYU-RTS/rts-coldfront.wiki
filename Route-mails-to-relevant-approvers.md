@@ -9,8 +9,8 @@ https://github.com/NYU-RTS/rts-coldfront/pull/30
         - **Changes to `send_expiring_mails` logic:**
         - **Previous behavior:** Iterated over all `AllocationUser` entries and sent emails based on user-specific roles in the allocation (e.g., if the user was linked to the project or allocation).
         - **Updated behavior:** Now directly queries for **allocations that are expiring** (based on `EMAIL_ALLOCATION_EXPIRING_NOTIFICATION_DAYS`), and sends notifications to:
-            - ✅ **Approvers** whose `approver_profile.schools` include the allocation’s project school.
-            - ✅ The **PI (Principal Investigator)** of the project.
+            - **Approvers** whose `approver_profile.schools` include the allocation’s project school.
+            - The **PI (Principal Investigator)** of the project.
     - expired:
         - **Previous behavior:** Iterated over all users and their associated `AllocationUser` entries to find expired allocations, sending notifications based on user involvement in the project.
         - **Updated behavior:** Now directly queries for **allocations that expired yesterday**, and sends notifications to:
