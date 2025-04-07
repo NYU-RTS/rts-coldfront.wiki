@@ -14,7 +14,7 @@ https://github.com/NYU-RTS/rts-coldfront/pull/30
     - expired:
         - **Previous behavior:** Iterated over all users and their associated `AllocationUser` entries to find expired allocations, sending notifications based on user involvement in the project.
         - **Updated behavior:** Now directly queries for **allocations that expired yesterday**, and sends notifications to:
-            - **1) Approvers** whose `approver_profile.schools` include the allocation’s project school.
+            - 1) **Approvers** whose `approver_profile.schools` include the allocation’s project school.
             - 2) The **PI (Principal Investigator)** of the project.
 - [[coldfront/core/utils/mail.py](https://github.com/NYU-RTS/rts-coldfront#diff-de2ac99e3e7af523acef8db66f625d319738cdf3781b00cb84916cfbec176bf6)](https://github.com/NYU-RTS/rts-coldfront#diff-de2ac99e3e7af523acef8db66f625d319738cdf3781b00cb84916cfbec176bf6) (allocation creation mails)
     - Updated send_allocation_admin_email to send allocation creation emails only to approvers whose associated schools include the allocation's project school.
