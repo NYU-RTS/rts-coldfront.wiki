@@ -8,3 +8,5 @@ Coldfront Custom Changes List with PR Links
 * Auto slurm account name assignment https://github.com/NYU-RTS/rts-coldfront/pull/20
 * Resource restriction by schools https://github.com/NYU-RTS/rts-coldfront/pull/21
 * Route mails to relevant approvers https://github.com/NYU-RTS/rts-coldfront/pull/29
+
+Local deployment with podman: https://github.com/NYU-RTS/rts-coldfront/wiki/Local-deployment-with-podman
